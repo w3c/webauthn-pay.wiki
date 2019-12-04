@@ -18,3 +18,6 @@ For more information on FIDO authentication results as input to 3-D Secure, see 
 * The user checks out and elects to pay with a credit card.
 * The merchant site wishes to use the previous authentication results as input to the 3-D Secure protocol. The bank that issued the credit card uses the authentication results in its risk engines.
 
+# Delegation by issuing bank of authentication results to merchant
+
+* TBD
