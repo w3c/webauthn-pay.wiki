@@ -28,3 +28,6 @@ This approach requires less trust between merchant FIDO server and issuer.
 # Issuing bank is relying party
 
 ## Issuing bank provides merchants with access to credentials
+
+* At enrollment time...
+* At transaction time...
