@@ -10,8 +10,8 @@ Note: In what follows, "merchant" can mean "merchant or their payment service pr
 
 ## Merchant shares subset of credentials for issuer risk assessment
 
-# Issuing bank is relying party
+## Merchant shares all credentials for validation by issuer FIDO server
 
-## Issuing bank receives all credentials from merchant
+# Issuing bank is relying party
 
 ## Issuing bank provides merchants with access to credentials
