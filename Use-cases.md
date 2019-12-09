@@ -8,7 +8,10 @@ Note: In what follows, "merchant" can mean "merchant or their payment service pr
 
 ## Merchant authenticates user; shares success flag with issuer
 
-* This would require a strong trust relationship between merchant and issuer.
+* At enrollment time, merchant shares no authentication information with issuer; issuer performs its own authentication.
+* At transaction time, merchant shares success signal with issuer.
+
+**Note**: This requires a strong trust relationship between merchant and issuer.
 
 ## Merchant authenticates user; shares subset of FIDO credentials with issuer
 
