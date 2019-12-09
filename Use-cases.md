@@ -20,12 +20,15 @@ Note: In what follows, "merchant" can mean "merchant or their payment service pr
 
 **Note**: FIDO and EMVCo are working to define a subset.
 
+**Note**: Compared to the previous use case, this approach requires some trust relationship between merchant FIDO server and issuer.
+
+
 ## Merchant authenticates user; shares all FIDO credentials with issuer
 
 * At enrollment time, merchant shares registration assertion data with issuer. Issuer performs its own authentication.
 * At transaction time, merchant shares authentication assertion data with issuer for full validation.
 
-**Note**: This approach requires less trust between merchant FIDO server and issuer than the previous use case.
+**Note**: Compared to the previous use case, this approach does not require a trust relationship between merchant FIDO server and issuer.
 
 # Issuing bank is relying party
 
