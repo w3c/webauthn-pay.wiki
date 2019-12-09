@@ -25,7 +25,7 @@ Note: In what follows, "merchant" can mean "merchant or their payment service pr
 * At enrollment time, merchant shares registration assertion data with issuer. Issuer performs its own authentication.
 * At transaction time, merchant shares authentication assertion data with issuer for full validation.
 
-This approach requires less trust between merchant FIDO server and issuer.
+**Note**: This approach requires less trust between merchant FIDO server and issuer than the previous use case.
 
 # Issuing bank is relying party
 
