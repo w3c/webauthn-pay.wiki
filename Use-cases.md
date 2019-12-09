@@ -2,7 +2,7 @@ Payments use cases intended to inform discussions about Web Authentication capab
 
 A theme common to these use cases is the desire to reduce to a minimum the number of explicit authorization events that interrupt the user's task.
 
-**Note**: In what follows, "merchant" can mean "merchant or their payment service provider." We recognize that for use cases where the payment service provider code is included via an iframe, that the WebAuthn WG is already discussing enabling WebAuthn from an embedded iframe.
+**Note**: In what follows, "merchant" can mean the merchant itself, the merchan's payment service provider, or even a payment handler. We recognize that for use cases where the payment service provider code is included via an iframe, that the WebAuthn WG is already discussing enabling WebAuthn from an embedded iframe.
 
 # Merchant is relying party
 
