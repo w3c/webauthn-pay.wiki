@@ -32,14 +32,16 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
 
 # Issuing bank is relying party
 
-## Merchant acts as pass-through between issuing bank FIDO server and client
+## Merchant is a pass-through between the issuing bank's FIDO server and the client
 
 * At enrollment time, issuer performs its own authentication and creates FIDO credentials.
 * At transaction time:
    * The merchant invokes 3DS. 
    * As part of risk assessment, the issuing bank decides to request that the merchant authenticate the user with reference to the issuer's FIDO credentials for that user.
    * The merchant calls Web Authentication and forwards the results to the issuer, which validates them.
-   * The 3DS protocol completes
+   * The 3DS protocol completes.
   
+**Notes**:
 
-**Note**: This approach enables ...
+* With this approach, merchants are not required to operate their own FIDO server. This may reduce friction for guest checkout. 
+* This approach can be used in conjunction with trust tokens to improve risk assessment and potentially reduce the number of subsequent step-ups for some period of time, in a privacy-protecting way.
