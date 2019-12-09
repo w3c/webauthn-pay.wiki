@@ -18,10 +18,7 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
 * At enrollment time, merchant shares a subset of FIDO credentials with issuer. Issuer performs its own authentication.
 * At transaction time, merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
 
-**Note**: FIDO and EMVCo are working to define a subset.
-
 **Note**: Compared to the previous use case, this approach requires some trust relationship between merchant FIDO server and issuer.
-
 
 ## Merchant authenticates user; shares all FIDO credentials with issuer
 
