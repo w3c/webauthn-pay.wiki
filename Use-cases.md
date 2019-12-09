@@ -15,8 +15,10 @@ Note: In what follows, "merchant" can mean "merchant or their payment service pr
 
 ## Merchant authenticates user; shares subset of FIDO credentials with issuer
 
-* At enrollment time, merchant shares public key (as identifier) with issuer. Issuer performs its own authentication.
-* At transaction time, merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. **Note**: FIDO and EMVCo are working to define a subset.
+* At enrollment time, merchant shares a subset of FIDO credentials with issuer. Issuer performs its own authentication.
+* At transaction time, merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
+
+**Note**: FIDO and EMVCo are working to define a subset.
 
 ## Merchant authenticates user; shares all FIDO credentials with issuer
 
