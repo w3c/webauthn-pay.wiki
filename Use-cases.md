@@ -8,19 +8,19 @@ Note: In what follows, "merchant" can mean "merchant or their payment service pr
 
 ## Merchant authenticates user; shares success flag with issuer
 
-* At enrollment time, merchant shares no authentication information with issuer; issuer performs its own authentication.
+* At enrollment time, merchant shares no authentication information with issuer. Issuer performs its own authentication.
 * At transaction time, merchant shares success signal with issuer.
 
 **Note**: This requires a strong trust relationship between merchant and issuer.
 
 ## Merchant authenticates user; shares subset of FIDO credentials with issuer
 
-* At enrollment time, merchant shares public key (as identifier) with issuer.
+* At enrollment time, merchant shares public key (as identifier) with issuer. Issuer performs its own authentication.
 * At transaction time, merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. **Note**: FIDO and EMVCo are working to define a subset.
 
 ## Merchant authenticates user; shares all FIDO credentials with issuer
 
-* At enrollment time, merchant shares registration assertion data with issuer.
+* At enrollment time, merchant shares registration assertion data with issuer. Issuer performs its own authentication.
 * At transaction time, merchant shares authentication assertion data with issuer for full validation.
 
 This approach requires less trust between merchant FIDO server and issuer.
