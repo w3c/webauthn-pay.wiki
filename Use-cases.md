@@ -13,7 +13,7 @@ Note: In what follows, "merchant" can mean "merchant or their payment service pr
 ## Merchant authenticates user; shares subset of FIDO credentials with issuer
 
 * Merchant forwards public key (as identifier) to issuer at enrollment time.
-* At transaction time, issuer can use subset of FIDO credentials (e.g., public key) for risk assessment. Issuer can also use subset for partial revalidation.
+* At transaction time, issuer can use subset of FIDO credentials (including the public key) for risk assessment. Issuer can also use subset for partial revalidation.
 
 This approach requires some level of trust between merchant FIDO server and issuer. 
 
