@@ -6,9 +6,9 @@ Note: In what follows, "merchant" can mean "merchant or their payment service pr
 
 # Merchant is relying party
 
-## Issuing bank trusts merchant
+## Merchant indicates successful authentication (without details)
 
-## Issuing bank does not trust merchant
+## Merchant shares subset of credentials for issuer risk assessment
 
 # Issuing bank is relying party
 
