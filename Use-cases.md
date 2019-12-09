@@ -6,11 +6,20 @@ Note: In what follows, "merchant" can mean "merchant or their payment service pr
 
 # Merchant is relying party
 
-## Merchant indicates successful authentication (without details)
+## Merchant authenticates user; shares success flag with issuer
 
-## Merchant shares subset of credentials for issuer risk assessment
+* This would require a strong trust relationship between merchant and issuer.
 
-## Merchant shares all credentials for validation by issuer FIDO server
+## Merchant authenticates user; shares subset of FIDO credentials with issuer
+
+* Issuer can use subset of FIDO credentials (e.g., public key) for risk assessment 
+* Issuer can also use subset for partial revalidation.
+
+Note: FIDO and EMVCo are working to define a subset.
+
+## Merchant authenticates user; shares all FIDO credentials with issuer
+
+* Issuer uses FIDO credentials for full validation.
 
 # Issuing bank is relying party
 
