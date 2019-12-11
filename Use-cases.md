@@ -40,5 +40,5 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
   
 **Notes**:
 
-* With this approach, merchants are not required to operate their own FIDO server. This may reduce friction for guest checkout. 
+* With this approach, merchants are not required to operate their own FIDO server. This approach may also reduce friction for guest checkout. 
 * This approach can be used in conjunction with trust tokens to improve risk assessment and potentially reduce the number of subsequent step-ups for some period of time, in a privacy-protecting way.
