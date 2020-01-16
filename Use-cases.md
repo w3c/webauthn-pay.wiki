@@ -53,4 +53,4 @@ In each flow below:
 **Notes**:
 
 * With this approach, merchants are not required to operate their own FIDO server. This approach may also reduce friction for guest checkout. 
-* This approach can be used in conjunction with trust tokens to improve risk assessment and potentially reduce the number of subsequent step-ups for some period of time, in a privacy-protecting way.
+* The Web Payment Security IG and Privacy IG are discussing how to use technologies other than cookies to help reduce the need for re-authentication after the first time.
