@@ -6,7 +6,7 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
 
 # Cardholder authentication
 
-* On the merchant site, the user chooses to pay with a card.
+* On the merchant site, the cardholder chooses to pay with a card.
 * In order to reduce fraud, the merchant (or user's payment handler) initiates a process behind the scenes to enable the issuing bank to authenticate the cardholder.
 
 Below we describe different authentication flows that may take place.
