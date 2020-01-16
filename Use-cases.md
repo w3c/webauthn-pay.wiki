@@ -13,23 +13,28 @@ Below we describe different authentication flows that may take place, and how th
 
 ## Merchant is relying party
 
+In each flow below:
+
+* The user enrolls the authenticator with the merchant.
+* At enrollment time, the issuer performs its own authentication.
+
 ### Merchant authenticates user; shares success flag with issuer
 
-* At enrollment time, merchant shares no authentication information with issuer. Issuer performs its own authentication.
+* At enrollment time, merchant shares no authentication information with issuer. 
 * At transaction time, merchant shares success signal with issuer.
 
 **Note**: This requires a strong trust relationship between merchant FIDO server and issuer.
 
 ### Merchant authenticates user; shares subset of FIDO credentials with issuer
 
-* At enrollment time, merchant shares a subset of FIDO credentials with issuer. Issuer performs its own authentication.
+* At enrollment time, merchant shares a subset of FIDO credentials with issuer.
 * At transaction time, merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
 
 **Note**: Compared to the previous use case, this approach requires some trust relationship between merchant FIDO server and issuer.
 
 ### Merchant authenticates user; shares all FIDO credentials with issuer
 
-* At enrollment time, merchant shares registration assertion data with issuer. Issuer performs its own authentication.
+* At enrollment time, merchant shares registration assertion data with issuer.
 * At transaction time, merchant shares authentication assertion data with issuer for full validation.
 
 **Note**: Compared to the previous use case, this approach does not require a trust relationship between merchant FIDO server and issuer.
