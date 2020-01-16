@@ -1,4 +1,4 @@
-Payments use cases intended to inform discussions about Web Authentication capabilities.
+Here we describe payments use cases to inform discussions about Web Authentication capabilities.
 
 A theme common to these use cases is the desire to reduce to a minimum the number of explicit authorization events that interrupt the user's task.
 
