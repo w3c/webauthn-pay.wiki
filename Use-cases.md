@@ -4,32 +4,39 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
 
 **Note**: In what follows, "merchant" can mean the merchant itself, the merchant's payment service provider (e.g., from an iframe), or even a payment handler. We recognize that for use cases where the payment service provider code is included via an iframe, that the WebAuthn WG is already discussing enabling WebAuthn from an embedded iframe.
 
-# Merchant is relying party
+# Cardholder authentication
 
-## Merchant authenticates user; shares success flag with issuer
+* On the merchant site, the user chooses to pay with a card.
+* In order to reduce fraud, the merchant (or user's payment handler) initiates a process behind the scenes to enable the issuing bank to authenticate the cardholder.
+
+Below we describe different authentication flows that may take place.
+
+## Merchant is relying party
+
+### Merchant authenticates user; shares success flag with issuer
 
 * At enrollment time, merchant shares no authentication information with issuer. Issuer performs its own authentication.
 * At transaction time, merchant shares success signal with issuer.
 
 **Note**: This requires a strong trust relationship between merchant FIDO server and issuer.
 
-## Merchant authenticates user; shares subset of FIDO credentials with issuer
+### Merchant authenticates user; shares subset of FIDO credentials with issuer
 
 * At enrollment time, merchant shares a subset of FIDO credentials with issuer. Issuer performs its own authentication.
 * At transaction time, merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
 
 **Note**: Compared to the previous use case, this approach requires some trust relationship between merchant FIDO server and issuer.
 
-## Merchant authenticates user; shares all FIDO credentials with issuer
+### Merchant authenticates user; shares all FIDO credentials with issuer
 
 * At enrollment time, merchant shares registration assertion data with issuer. Issuer performs its own authentication.
 * At transaction time, merchant shares authentication assertion data with issuer for full validation.
 
 **Note**: Compared to the previous use case, this approach does not require a trust relationship between merchant FIDO server and issuer.
 
-# Issuing bank is relying party
+## Issuing bank is relying party
 
-## Merchant is a pass-through between the issuing bank's FIDO server and the client
+### Merchant is a pass-through between the issuing bank's FIDO server and the client
 
 * At enrollment time, issuer performs its own authentication and creates FIDO credentials.
 * At transaction time:
