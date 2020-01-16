@@ -7,9 +7,9 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
 # Cardholder authentication
 
 * On the merchant site, the cardholder chooses to pay with a card.
-* In order to reduce fraud, the merchant (or user's payment handler) initiates a process behind the scenes to enable the issuing bank to authenticate the cardholder.
+* In order to reduce fraud or for other reasons, the merchant chooses to leverage protocols (from EMVCo) intended to authenticate the cardholder. These protocols in turn can take advantage of Web Authentication / FIDO2.
 
-Below we describe different authentication flows that may take place.
+Below we describe different authentication flows that may take place, and how they may vary according to which party to the transaction is the relying party.
 
 ## Merchant is relying party
 
