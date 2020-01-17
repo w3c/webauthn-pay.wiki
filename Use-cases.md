@@ -13,7 +13,7 @@ In this protocol, ultimately the issuing bank decides whether it is satisfied wi
 
 ## Issuing bank is relying party
 
-In all of the scenarios where the issuing bank is the relying party, authenticator enrollment would typically happen outside of a transaction.
+In all of the scenarios where the issuing bank is the relying party, authenticator enrollment would typically happen outside of a transaction. In these flows, the issuing bank operates a FIDO server and the merchant does not.
 
 ### Merchant is not involved in authentication
 
@@ -24,21 +24,22 @@ In all of the scenarios where the issuing bank is the relying party, authenticat
    * The user authenticates to the issuing bank application (with FIDO credentials).
    * The 3DS protocol completes.
 
-Note: At the current time, this is the most common flow.
+**Notes**:
+
+* At the current time, this is the most common flow.
 
 ### Merchant is a pass-through between the issuing bank's FIDO server and the client
 
 * At enrollment time, issuer performs its own authentication and creates FIDO credentials.
 * At transaction time:
    * The merchant invokes 3DS. 
-   * As part of risk assessment, the ACS server of the issuing bank requests that the merchant authenticate the user with reference to the issuer's FIDO credentials for that user.
-   * The merchant calls Web Authentication and forwards the results to the issuer, which validates them.
+   * If the challenge flow takes place, the ACS, via code embedded in the merchant site, requests that the merchant authenticate the user. The ACS provides the parameters necessary for the merchant to perform Web Authentication.
+   * The merchant calls Web Authentication (using the issuing bank's parameters) and forwards the authentication assertion data to the issuer, which validates them.
    * The 3DS protocol completes.
   
 **Notes**:
 
-* With this approach, merchants are not required to operate their own FIDO server. This approach may also reduce friction for guest checkout. 
-* The Web Payment Security IG and Privacy IG are discussing how to use technologies other than cookies to help reduce the need for re-authentication after the first time.
+* This approach may also reduce friction for guest checkout because the user only enrolls the FIDO authenticator one time with the issuing bank, rather than with each site the user visits.
 
 ## Merchant is relying party
 
@@ -56,7 +57,7 @@ In each flow below:
 
 ### Merchant authenticates user; shares subset of FIDO credentials with issuer
 
-* At enrollment time, merchant shares a subset of FIDO credentials with issuer.
+* With this approach, the issuing bank operates a FIDO server. The merchant does not.
 * At transaction time, merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
 
 **Note**: Compared to the previous use case, this approach requires some trust relationship between merchant FIDO server and issuer.
