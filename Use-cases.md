@@ -43,10 +43,12 @@ In all of the scenarios where the issuing bank is the relying party, authenticat
 
 ## Merchant is relying party
 
+In these flows, the merchant bank operates a FIDO server and the issuing bank does not have to. Merchants may prefer this approach in order to exercise more control over the authentication user experience. For more information on this type of use case, see, for example the FIDO white paper "[FIDO & PSD2 – Providing for a Satisfactory Customer Journey](https://fidoalliance.org/white-paper-fido-psd2-providing-for-a-satisfactory-customer-journey/)."
+
 In each flow below:
 
 * The user enrolls the authenticator with the merchant.
-* At enrollment time, the issuer performs its own authentication.
+* The merchant typically communicates with the issuing bank to validate the identity of the cardholder. For example, this validation might take place via the challenge flow of the 3-D Secure protocol.
 
 ### Merchant authenticates user; shares success flag with issuer
 
