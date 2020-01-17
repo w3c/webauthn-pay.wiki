@@ -4,7 +4,7 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
 
 **Note**: In what follows, "merchant" can mean the merchant itself, the merchant's payment service provider (e.g., from an iframe), or even a payment handler. We recognize that for use cases where the payment service provider code is included via an iframe, that the WebAuthn WG is already discussing enabling WebAuthn from an embedded iframe.
 
-# Cardholder authentication
+# Cardholder Authentication
 
 * On the merchant site, the cardholder chooses to pay with a card.
 * In order to reduce fraud or for other reasons, the merchant chooses to leverage protocols (from EMVCo) intended to authenticate the cardholder. These protocols in turn can take advantage of Web Authentication / FIDO2.
@@ -60,3 +60,10 @@ In these flows, the amount of information may vary in part based on the trust re
 * **Minimal sharing**: merchant only shares a "success signal" with issuer.
 * **Moderate sharing**: merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
 * **Maximal sharing**: merchant shares authentication assertion data with issuer for full validation.
+
+# Enrollment Journeys
+
+NOTES FOR NOW:
+
+* How does the merchant or issuing bank know whether the cardholder has an authenticator?
+* How does the merchant or issuing bank know whether the cardholder has an authenticator already registered with the relying party?
