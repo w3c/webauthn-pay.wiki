@@ -50,7 +50,7 @@ In these flows, the merchant bank operates a FIDO server and the issuing bank do
 
 In each flow below:
 
-* The user enrolls the authenticator with the merchant.
+* The user enrolls an authenticator with the merchant.
 * The merchant typically communicates with the issuing bank to validate the identity of the cardholder. For example, this validation might take place via the challenge flow of the 3-D Secure protocol.
 
 ### Merchant authenticates user; shares success flag with issuer
