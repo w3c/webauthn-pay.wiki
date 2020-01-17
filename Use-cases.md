@@ -13,7 +13,10 @@ In this protocol, ultimately the issuing bank decides whether it is satisfied wi
 
 ## Issuing bank is relying party
 
-In all of the scenarios where the issuing bank is the relying party, authenticator enrollment would typically happen outside of a transaction. In these flows, the issuing bank operates a FIDO server and the merchant does not.
+In each flow below:
+
+* The user enrolls an authenticator with the issuing bank. Authenticator enrollment would typically happen outside of a transaction. 
+* In these flows, the issuing bank operates a FIDO server and the merchant does not.
 
 ### Merchant is not involved in authentication
 
