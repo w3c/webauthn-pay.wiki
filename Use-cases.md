@@ -11,6 +11,22 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
 
 In this protocol, ultimately the issuing bank decides whether it is satisfied with the authentication. However, the issuing bank may delegate some aspects of authentication to the merchant. Below we describe different authentication flows that may take place, and how they may vary according to which party to the transaction is the relying party.
 
+## Issuing bank is relying party
+
+### Merchant is a pass-through between the issuing bank's FIDO server and the client
+
+* At enrollment time, issuer performs its own authentication and creates FIDO credentials.
+* At transaction time:
+   * The merchant invokes 3DS. 
+   * As part of risk assessment, the ACS server of the issuing bank requests that the merchant authenticate the user with reference to the issuer's FIDO credentials for that user.
+   * The merchant calls Web Authentication and forwards the results to the issuer, which validates them.
+   * The 3DS protocol completes.
+  
+**Notes**:
+
+* With this approach, merchants are not required to operate their own FIDO server. This approach may also reduce friction for guest checkout. 
+* The Web Payment Security IG and Privacy IG are discussing how to use technologies other than cookies to help reduce the need for re-authentication after the first time.
+
 ## Merchant is relying party
 
 In each flow below:
@@ -39,18 +55,3 @@ In each flow below:
 
 **Note**: Compared to the previous use case, this approach does not require a trust relationship between merchant FIDO server and issuer.
 
-## Issuing bank is relying party
-
-### Merchant is a pass-through between the issuing bank's FIDO server and the client
-
-* At enrollment time, issuer performs its own authentication and creates FIDO credentials.
-* At transaction time:
-   * The merchant invokes 3DS. 
-   * As part of risk assessment, the ACS server of the issuing bank requests that the merchant authenticate the user with reference to the issuer's FIDO credentials for that user.
-   * The merchant calls Web Authentication and forwards the results to the issuer, which validates them.
-   * The 3DS protocol completes.
-  
-**Notes**:
-
-* With this approach, merchants are not required to operate their own FIDO server. This approach may also reduce friction for guest checkout. 
-* The Web Payment Security IG and Privacy IG are discussing how to use technologies other than cookies to help reduce the need for re-authentication after the first time.
