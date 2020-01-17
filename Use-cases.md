@@ -53,24 +53,10 @@ In each flow below:
 * The user enrolls an authenticator with the merchant.
 * The merchant typically communicates with the issuing bank to validate the identity of the cardholder. For example, this validation might take place via the challenge flow of the 3-D Secure protocol.
 
-### Merchant authenticates user; shares success flag with issuer
+### Merchant shares authentication information at transaction time
 
-* At enrollment time, merchant shares no authentication information with issuer. 
-* At transaction time, merchant shares success signal with issuer.
+In these flows, the amount of information may vary in part based on the trust relationship between the merchant and the issuing bank. For example:
 
-**Note**: This requires a strong trust relationship between merchant FIDO server and issuer.
-
-### Merchant authenticates user; shares subset of FIDO credentials with issuer
-
-* With this approach, the issuing bank operates a FIDO server. The merchant does not.
-* At transaction time, merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
-
-**Note**: Compared to the previous use case, this approach requires some trust relationship between merchant FIDO server and issuer.
-
-### Merchant authenticates user; shares all FIDO credentials with issuer
-
-* At enrollment time, merchant shares registration assertion data with issuer.
-* At transaction time, merchant shares authentication assertion data with issuer for full validation.
-
-**Note**: Compared to the previous use case, this approach does not require a trust relationship between merchant FIDO server and issuer.
-
+* Minimal sharing: merchant only shares a "success signal" with issuer.
+* Moderate sharing: merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
+* Maximal sharing: merchant shares authentication assertion data with issuer for full validation.
