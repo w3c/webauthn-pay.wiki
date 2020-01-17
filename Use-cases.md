@@ -57,6 +57,6 @@ In each flow below:
 
 In these flows, the amount of information may vary in part based on the trust relationship between the merchant and the issuing bank. For example:
 
-* Minimal sharing: merchant only shares a "success signal" with issuer.
-* Moderate sharing: merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
-* Maximal sharing: merchant shares authentication assertion data with issuer for full validation.
+* **Minimal sharing**: merchant only shares a "success signal" with issuer.
+* **Moderate sharing**: merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
+* **Maximal sharing**: merchant shares authentication assertion data with issuer for full validation.
