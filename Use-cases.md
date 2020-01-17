@@ -8,6 +8,7 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
 
 * On the merchant site, the cardholder chooses to pay with a card.
 * In order to reduce fraud or for other reasons, the merchant chooses to leverage protocols (from EMVCo) intended to authenticate the cardholder. These protocols in turn can take advantage of Web Authentication / FIDO2.
+* In this protocol, ultimately the issuing bank decides whether it is satisfied with the authentication. However, the issuing bank may delegate some aspects of authentication to the merchant.
 
 Below we describe different authentication flows that may take place, and how they may vary according to which party to the transaction is the relying party.
 
