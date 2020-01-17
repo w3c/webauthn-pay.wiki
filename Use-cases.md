@@ -13,6 +13,17 @@ In this protocol, ultimately the issuing bank decides whether it is satisfied wi
 
 ## Issuing bank is relying party
 
+In all of the scenarios where the issuing bank is the relying party, authenticator enrollment would typically happen outside of a transaction.
+
+### Merchant is not involved in authentication
+
+* At enrollment time, issuer performs its own authentication and creates FIDO credentials.
+* At transaction time:
+   * The merchant invokes 3DS.
+   * If the challenge flow takes place, the issuing bank, via code embedded in the merchant site, redirects the user to an application of the issuing bank.
+   * The user authenticates with FIDO credentials.
+   * The 3DS protocol completes.
+
 ### Merchant is a pass-through between the issuing bank's FIDO server and the client
 
 * At enrollment time, issuer performs its own authentication and creates FIDO credentials.
