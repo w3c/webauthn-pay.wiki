@@ -24,6 +24,8 @@ In all of the scenarios where the issuing bank is the relying party, authenticat
    * The user authenticates with FIDO credentials.
    * The 3DS protocol completes.
 
+Note: This is the most common scenario currently.
+
 ### Merchant is a pass-through between the issuing bank's FIDO server and the client
 
 * At enrollment time, issuer performs its own authentication and creates FIDO credentials.
