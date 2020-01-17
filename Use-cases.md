@@ -21,10 +21,10 @@ In all of the scenarios where the issuing bank is the relying party, authenticat
 * At transaction time:
    * The merchant invokes 3DS.
    * If the challenge flow takes place, the issuing bank, via code embedded in the merchant site, redirects the user to an application of the issuing bank.
-   * The user authenticates with FIDO credentials.
+   * The user authenticates to the issuing bank application (with FIDO credentials).
    * The 3DS protocol completes.
 
-Note: This is the most common scenario currently.
+Note: At the current time, this is the most common flow.
 
 ### Merchant is a pass-through between the issuing bank's FIDO server and the client
 
