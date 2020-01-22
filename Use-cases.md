@@ -44,6 +44,20 @@ In each flow below:
 
 * This approach may also reduce friction for guest checkout because the user only enrolls the FIDO authenticator one time with the issuing bank, rather than with each site the user visits.
 
+### Merchant is a pass-through between the issuing bank's FIDO server and the client ("federated authentication"), store-and-forward model
+
+* At enrollment time, issuer performs its own authentication and creates FIDO credentials.
+* At transaction time:
+   * The merchant fetches Web Authentication parameters via a backend call to the issuer (the results of which can be cached)
+   * The merchant invokes the Web Authentication API and receives some sort of cryptogram in response; no network requests to the issuer origin are required.
+   * The merchant forwards the cryptogram to the issuer for validation via a second backend call. (We might also consider having a mechanism for merchants to check the cryptogram on their own in case the issuer is down, but it seems like this might involve a privacy trade-off for the user).
+   * The issuing bank validates the cryptogram.
+  
+**Notes**:
+
+* Some merchants may not wish to embed resources from (a large number) of issuing banks. Instead of embedding (ACS) code, therefore, this flow involves passing data to an issuing bank endpoint. However, making network requests to the issuer can be problematic in cases where the issuer has downtime or experiences network   disruptions. Not all issuers are able to run highly-available internet-facing services, and the way that banks present a large target for DDOS attacks is always a concern. Further, because the payments use case involves coordinating between two parties (the merchant origin and the issuer origin), it's very difficult to pinpoint these sorts of problems when they're reported by customers. In contrast, the card networks are built around a store-and-forward model where messages can be queued if a component is unavailable. In an ideal world, Web Authentication would integrate with the card networks in a way that preserves this property, 
+* This approach may also reduce friction for guest checkout because the user only enrolls the FIDO authenticator one time with the issuing bank, rather than with each site the user visits.
+
 ## Merchant is relying party
 
 In these flows, the merchant bank operates a FIDO server and the issuing bank does not have to. Merchants may prefer this approach in order to exercise more control over the authentication user experience. For more information on this type of use case, see, for example the FIDO white paper "[FIDO & PSD2 – Providing for a Satisfactory Customer Journey](https://fidoalliance.org/white-paper-fido-psd2-providing-for-a-satisfactory-customer-journey/)."
