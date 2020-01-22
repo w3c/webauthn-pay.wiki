@@ -73,9 +73,21 @@ Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions i
   * Question: Can the browser implement some of the functionality performed by embedded ACS code?
 * Reduce need for real-time network requests to the issuing bank (due to security and maintenance costs of banks providing network-facing services).
   * Question: Instead, consider a store-and-forward model where messages can be queued if a component is unavailable.
-* Support origin-constrained use cases (e.g., one authenticator identity used for banking that can only be used in a first party context and never from a third; and one identity used only from third party contexts and never from a first party (banking) context). 
 
 ## Enrollment Journeys
 
 * How does the merchant or issuing bank know whether the cardholder has an authenticator?
 * How does the merchant or issuing bank know whether the cardholder has an authenticator already registered with the relying party?
+
+# Good Practices
+
+## Different keys for different purposes
+
+An issuing bank supports Web Authentication for their online banking portal; we can imagine that customers use it to log in, to confirm large transfers, and for other sensitive account actions.
+
+If this bank wants to adopt Web Authentication for the payments use case, they would reasonably want to take the precaution of separating thecredentials used for payments from the credentials used for online banking. The bank wants, in effect, to require two identities:
+
+* one used for online banking, which can *never* be accessed from a third-party context and can *only* be used to mint online banking sessions, and 
+* one that can only meaningfully be accessed from a third-party context (i.e. the bank won't let it be used to mint online banking sessions) and is instead used to mint some kind of payment cryptograms (a signature over a   transaction ID and amount and merchant origin, more or less). 
+
+Based on [22 Jan 2020 discussion](https://www.w3.org/2020/01/22-webauthn-pay-minutes.html), one approach is for the issuing bank to set up one domain for banking and one for payments. This will lead to enrollment and usage of distinct relying party IDs (RPIDs), and the bank will be able to ensure that keys are being used for the proper purpose.
