@@ -73,6 +73,7 @@ Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions i
   * Question: Can the browser implement some of the functionality performed by embedded ACS code?
 * Reduce need for real-time network requests to the issuing bank (due to security and maintenance costs of banks providing network-facing services).
   * Question: Instead, consider a store-and-forward model where messages can be queued if a component is unavailable.
+* Support origin-constrained use cases (e.g., one authenticator identity used for banking that can only be used in a first party context and never from a third; and one identity used only from third party contexts and never from a first party (banking) context). 
 
 ## Enrollment Journeys
 
