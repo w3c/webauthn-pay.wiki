@@ -61,9 +61,14 @@ In these flows, the amount of information may vary in part based on the trust re
 * **Moderate sharing**: merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
 * **Maximal sharing**: merchant shares authentication assertion data with issuer for full validation.
 
-# Enrollment Journeys
+# Discussion
 
-NOTES FOR NOW:
+## Goals
+
+* Reducing user friction (a key to conversion rates). An ideal experience is two steps: click the "buy" button, then authenticate (e.g., touch authenticator or facial recognition). 
+  * BT Question: Can two gestures be combined into one, where clicking the "buy" button constitutes the presence check required by Web Authentication?
+
+## Enrollment Journeys
 
 * How does the merchant or issuing bank know whether the cardholder has an authenticator?
 * How does the merchant or issuing bank know whether the cardholder has an authenticator already registered with the relying party?
