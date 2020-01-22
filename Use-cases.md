@@ -81,7 +81,7 @@ Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions i
 
 # Good Practices
 
-## Different keys for different purposes
+## Distinct Keys for Distinct Purposes
 
 An issuing bank supports Web Authentication for their online banking portal; we can imagine that customers use it to log in, to confirm large transfers, and for other sensitive account actions.
 
