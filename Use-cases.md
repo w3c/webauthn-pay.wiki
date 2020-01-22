@@ -31,7 +31,7 @@ In each flow below:
 
 * At the current time, this is the most common flow.
 
-### Merchant is a pass-through between the issuing bank's FIDO server and the client
+### Merchant is a pass-through between the issuing bank's FIDO server and the client ("federated authentication")
 
 * At enrollment time, issuer performs its own authentication and creates FIDO credentials.
 * At transaction time:
