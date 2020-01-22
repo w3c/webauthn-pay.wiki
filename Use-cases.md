@@ -63,10 +63,16 @@ In these flows, the amount of information may vary in part based on the trust re
 
 # Discussion
 
+Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions in this section.
+
 ## Goals
 
 * Reducing user friction (a key to conversion rates). An ideal experience is two steps: click the "buy" button, then authenticate (e.g., touch authenticator or facial recognition). 
-  * BT Question: Can two gestures be combined into one, where clicking the "buy" button constitutes the presence check required by Web Authentication?
+  * Question: Can two gestures be combined into one, where clicking the "buy" button constitutes the presence check required by Web Authentication?
+* Reduce need for merchant to embed resources from third-party (e.g., issuing bank) origins in their pages.
+  * Question: Can the browser implement some of the functionality performed by embedded ACS code?
+* Reduce need for real-time network requests to the issuing bank (due to security and maintenance costs of banks providing network-facing services).
+  * Question: Instead, consider a store-and-forward model where messages can be queued if a component is unavailable.
 
 ## Enrollment Journeys
 
