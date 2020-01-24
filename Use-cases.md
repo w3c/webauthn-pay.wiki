@@ -67,7 +67,7 @@ In each flow below:
 * The user enrolls an authenticator with the merchant.
 * The merchant typically communicates with the issuing bank to validate the identity of the cardholder. For example, this validation might take place via the challenge flow of the 3-D Secure protocol.
 
-### Merchant shares authentication information at transaction time
+### Merchant shares authentication information at transaction time ("delegated authentication")
 
 In these flows, the amount of information may vary in part based on the trust relationship between the merchant and the issuing bank. For example:
 
