@@ -85,10 +85,10 @@ Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions i
   * Question: Could we go even further, where two gestures be combined into one: where clicking the "buy" button constitutes the presence check required by Web Authentication?
   * Or the inverse: where authenticating constitutes pushing the "buy" button?
   * Question: Can one gesture be used to mint multiple authenticator assertions for different origins? For example, when interacting with 4 SRC systems, could a single tap create authenticator assertions for each of the SRC systems to avoid the user tapping 4 times? For example: 
-   * The user enrolls an authenticator with each SRC system, e.g., when first enrolling a card associated with that SRC identity.
-   * At transaction time, the merchant (or payment handler) fetches public keys associated with that SRC identifier from each SRC system, and bundles them into a single Web Authentication call.
-   * The Authenticator generates N authenticator assertion responses, one per SRC system. 
-   * The merchant (or payment handler) returns the responses to the corresponding SRC systems.
+     * The user enrolls an authenticator with each SRC system, e.g., when first enrolling a card associated with that SRC identity.
+     * At transaction time, the merchant (or payment handler) fetches public keys associated with that SRC identifier from each SRC system, and bundles them into a single Web Authentication call.
+     * The Authenticator generates N authenticator assertion responses, one per SRC system. 
+     * The merchant (or payment handler) returns the responses to the corresponding SRC systems.
 * Reduce need for merchant to embed resources from third-party (e.g., issuing bank) origins in their pages.
   * Question: Can the browser implement some of the functionality performed by embedded ACS code?
 * Reduce need for real-time network requests to the issuing bank (due to security and maintenance costs of banks providing network-facing services).
