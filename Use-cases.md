@@ -57,6 +57,7 @@ In each flow below:
 
 * Some merchants may not wish to embed resources from (a large number) of issuing banks. Instead of embedding (ACS) code, therefore, this flow involves passing data to an issuing bank endpoint. However, making network requests to the issuer can be problematic in cases where the issuer has downtime or experiences network   disruptions. Not all issuers are able to run highly-available internet-facing services, and the way that banks present a large target for DDOS attacks is always a concern. Further, because the payments use case involves coordinating between two parties (the merchant origin and the issuer origin), it's very difficult to pinpoint these sorts of problems when they're reported by customers. In contrast, the card networks are built around a store-and-forward model where messages can be queued if a component is unavailable. In an ideal world, Web Authentication would integrate with the card networks in a way that preserves this property, 
 * This approach may also reduce friction for guest checkout because the user only enrolls the FIDO authenticator one time with the issuing bank, rather than with each site the user visits.
+* How the backend calls take place is a payment system implementation detail. For example, they might take place via 3DS, or SRC, or some other protocol.
 
 ## Merchant is relying party
 
