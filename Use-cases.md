@@ -83,7 +83,8 @@ Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions i
 
 * Reducing user friction (a key to conversion rates). An ideal experience is two steps: click the "buy" button, then authenticate (e.g., touch authenticator or facial recognition). 
   * Question: Could we go even further, where two gestures be combined into one: where clicking the "buy" button constitutes the presence check required by Web Authentication?
- * Question: Can one gesture be used to mint multiple authenticator assertions for different origins? For example, when interacting with 4 SRC systems, could a single tap create authenticator assertions for each of the SRC systems to avoid the user tapping 4 times? For example: 
+  * Or the inverse: where authenticating constitutes pushing the "buy" button?
+  * Question: Can one gesture be used to mint multiple authenticator assertions for different origins? For example, when interacting with 4 SRC systems, could a single tap create authenticator assertions for each of the SRC systems to avoid the user tapping 4 times? For example: 
    * The user enrolls an authenticator with each SRC system, e.g., when first enrolling a card associated with that SRC identity.
    * At transaction time, the merchant (or payment handler) fetches public keys associated with that SRC identifier from each SRC system, and bundles them into a single Web Authentication call.
    * The Authenticator generates N authenticator assertion responses, one per SRC system. 
