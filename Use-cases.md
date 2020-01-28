@@ -95,7 +95,9 @@ Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions i
 * Reduce need for real-time network requests to the issuing bank (due to security and maintenance costs of banks providing network-facing services).
   * Question: Instead, consider a store-and-forward model where messages can be queued if a component is unavailable.
 
-## Web Authentication and Device Changes
+## User Journey Topics
+
+### Presence Checks and Device Changes
 
 * How does the merchant or issuing bank know whether the cardholder has an authenticator?
 * How does the merchant or issuing bank know whether the cardholder has an authenticator already registered with the relying party?
