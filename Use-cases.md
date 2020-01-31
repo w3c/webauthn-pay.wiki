@@ -91,6 +91,13 @@ Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions i
    * The Authenticator generates N authenticator assertion responses, one per SRC system. 
    * The merchant (or payment handler) returns the responses to the corresponding SRC systems.
 
+## Messaging to WebAuthn Client from Payments Context
+
+At the [TPAC 2019 face-to-face](https://www.w3.org/2019/09/15-wpwg-minutes.html#item16) we discussed some scenarios that might benefit from the payment handler (or other payments context) being able to provide some input to the WebAuthn client:
+
+* Dynamic linking (per PSD2). John Bradley commented that "We could have info from the payment handler signed as part of the client data; ... I think we could meet SCA requirements across all browsers with existing authenticators...signing the payment handler output in client data."
+* Having more information from the payment handler might simplify UX in a way that makes it possible to use a single gesture for multiple activities.
+
 ## Reducing Need for Embedded Code
 
 * Reduce need for merchant to embed resources from third-party (e.g., issuing bank) origins in their pages.
