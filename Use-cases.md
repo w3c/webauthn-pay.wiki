@@ -80,7 +80,7 @@ In these flows, the amount of information may vary in part based on the trust re
 
 Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions in this section.
 
-## Goals
+## Single gestures for multiple activities
 
 * Reducing user friction (a key to conversion rates). An ideal experience is two steps: click the "buy" button, then authenticate (e.g., touch authenticator or facial recognition). 
   * Question: Could we go even further, where two gestures be combined into one: where clicking the "buy" button constitutes the presence check required by Web Authentication?
@@ -90,14 +90,15 @@ Many thanks to comments from Jonathan Grossar and Benjamin Tidor for questions i
    * At transaction time, the merchant (or payment handler) fetches public keys associated with that SRC identifier from each SRC system, and bundles them into a single Web Authentication call.
    * The Authenticator generates N authenticator assertion responses, one per SRC system. 
    * The merchant (or payment handler) returns the responses to the corresponding SRC systems.
+
+## Reducing Need for Embedded Code
+
 * Reduce need for merchant to embed resources from third-party (e.g., issuing bank) origins in their pages.
   * Question: Can the browser implement some of the functionality performed by embedded ACS code?
 * Reduce need for real-time network requests to the issuing bank (due to security and maintenance costs of banks providing network-facing services).
   * Question: Instead, consider a store-and-forward model where messages can be queued if a component is unavailable.
 
-## User Journey Topics
-
-### Presence Checks and Device Changes
+## User Journeys
 
 * How does the merchant or issuing bank know whether the cardholder has an authenticator?
 * How does the merchant or issuing bank know whether the cardholder has an authenticator already registered with the relying party?
