@@ -3,4 +3,10 @@ Per discussion in November 2019, the joint task force of the Web Authentication 
 * [[Payments use cases|use-cases]], primarily as input to the Web Authentication Working Group
 * Educational materials, primarily to help the payments industry with adoption of WebAuthn / FIDO for a variety of payments flows.
 
+# Meetings
 
+* [20 Feb 2020](https://www.w3.org/2020/02/19-webauthn-pay-minutes)
+* [22 Jan 2020](https://www.w3.org/2020/01/22-webauthn-pay-minutes)
+* [11 Dec 2019](https://www.w3.org/2019/12/11-webauthn-pay-minutes)
+* [27 Nov 2019](https://www.w3.org/2019/11/27-webauthn-pay-minutes)
+* [13 Nov 2019](https://www.w3.org/2019/11/13-webauthn-pay-minutes)
