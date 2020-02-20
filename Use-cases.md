@@ -59,6 +59,10 @@ In each flow below:
 * This approach may also reduce friction for guest checkout because the user only enrolls the FIDO authenticator one time with the issuing bank, rather than with each site the user visits.
 * How the backend calls take place is a payment system implementation detail. For example, they might take place via 3DS, or SRC, or some other protocol.
 
+### Issuing bank creates credentials on behalf of merchant
+
+* See [presentation from Dirk Balfanz](http://www.w3.org/2020/02/3p-creds-20200219.pdf)
+
 ## Merchant is relying party
 
 In these flows, the merchant bank operates a FIDO server and the issuing bank does not have to. Merchants may prefer this approach in order to exercise more control over the authentication user experience. For more information on this type of use case, see, for example the FIDO white paper "[FIDO & PSD2 – Providing for a Satisfactory Customer Journey](https://fidoalliance.org/white-paper-fido-psd2-providing-for-a-satisfactory-customer-journey/)."
