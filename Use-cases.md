@@ -61,7 +61,7 @@ In each flow below:
 
 ### Issuing bank creates credentials on behalf of merchant
 
-* See [presentation from Dirk Balfanz](http://www.w3.org/2020/02/3p-creds-20200219.pdf)
+* See [presentation from Dirk Balfanz](http://www.w3.org/2020/02/3p-creds-20200219.pdf) and [WebAuthn issue 1372](https://github.com/w3c/webauthn/issues/1372)
 
 ## Merchant is relying party
 
