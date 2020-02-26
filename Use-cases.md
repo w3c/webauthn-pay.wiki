@@ -124,6 +124,10 @@ At the [TPAC 2019 face-to-face](https://www.w3.org/2019/09/15-wpwg-minutes.html#
 * How does the merchant or issuing bank know whether the cardholder has an authenticator already registered with the relying party?
 * What happens if user enrolls authenticator when using one device, but then wants to authenticate on a different device? Does the user see an error message? Are they prompted to enroll a new authenticator? 
 
+## New Web Authentication Functionalities
+
+* Generation of credentials on behalf of another party, [WebAuthn issue 1372](https://github.com/w3c/webauthn/issues/1372)
+
 # Good Practices
 
 ## Distinct Keys for Distinct Purposes
