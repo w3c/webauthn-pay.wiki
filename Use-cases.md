@@ -91,7 +91,7 @@ In these flows, the amount of information may vary in part based on the trust re
 
 * **Minimal sharing**: merchant only shares a "success signal" with issuer.
 * **Moderate sharing**: merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
-* **Maximal sharing**: merchant shares authentication assertion data with issuer for full validation.
+* **Maximal sharing**: merchant shares authentication assertion data with issuer for full validation. See also [WebAuthn issue 1372](https://github.com/w3c/webauthn/issues/1372)
 
 # Discussion
 
