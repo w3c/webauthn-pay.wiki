@@ -61,6 +61,15 @@ In each flow below:
 
 ### Issuing bank creates credentials on behalf of merchant
 
+* At enrollment time, issuer performs its own authentication and creates FIDO credentials. These credentials are created so that another party (e.g., the merchant's PSP or a payment handler) can use them, and they are scoped to that origin. The issuer keeps track of the public key and also returns the key (and credential id) to the PSP / payment handler.
+* At transaction time:
+   * The merchant invokes 3DS. 
+   * The merchant calls Web Authentication (using the credential from the issuer) and forwards the authentication assertion data to the issuer.
+   * The issuer verifies the authentication assertion data.
+   * The 3DS protocol completes.
+
+**Notes**:
+
 * See [presentation from Dirk Balfanz](http://www.w3.org/2020/02/3p-creds-20200219.pdf) and [WebAuthn issue 1372](https://github.com/w3c/webauthn/issues/1372)
 
 ## Merchant is relying party
