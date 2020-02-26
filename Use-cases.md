@@ -59,7 +59,7 @@ In each flow below:
 * This approach may also reduce friction for guest checkout because the user only enrolls the FIDO authenticator one time with the issuing bank, rather than with each site the user visits.
 * How the backend calls take place is a payment system implementation detail. For example, they might take place via 3DS, or SRC, or some other protocol.
 
-### Issuing bank creates credentials on behalf of merchant
+### Issuing bank generates credentials "on behalf of merchant"
 
 * At enrollment time, issuer performs its own authentication and creates FIDO credentials. These credentials are created so that another party (e.g., the merchant's PSP or a payment handler) can use them, and they are scoped to that origin. The issuer keeps track of the public key and also returns the key (and credential id) to the PSP / payment handler.
 * At transaction time:
