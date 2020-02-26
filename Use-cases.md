@@ -11,6 +11,10 @@ A theme common to these use cases is the desire to reduce to a minimum the numbe
 
 In this protocol, ultimately the issuing bank decides whether it is satisfied with the authentication. However, the issuing bank may delegate some aspects of authentication to the merchant. Below we describe different authentication flows that may take place, and how they may vary according to which party to the transaction is the relying party.
 
+**Note**:
+
+* At this time we do not discuss maintaining information about prior authentication in pursuit of reducing user gestures during subsequent transactions.
+
 ## Issuing bank is relying party
 
 In each flow below:
