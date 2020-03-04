@@ -5,6 +5,7 @@ Per discussion in November 2019, the joint task force of the Web Authentication 
 
 # Meetings
 
+* [4 Mar 2020](https://www.w3.org/2020/03/04-webauthn-pay-minutes)
 * [20 Feb 2020](https://www.w3.org/2020/02/19-webauthn-pay-minutes)
 * [22 Jan 2020](https://www.w3.org/2020/01/22-webauthn-pay-minutes)
 * [11 Dec 2019](https://www.w3.org/2019/12/11-webauthn-pay-minutes)
