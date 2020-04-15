@@ -131,6 +131,7 @@ At the [TPAC 2019 face-to-face](https://www.w3.org/2019/09/15-wpwg-minutes.html#
 ## New Web Authentication Functionalities
 
 * Generation of credentials on behalf of another party, [WebAuthn issue 1372](https://github.com/w3c/webauthn/issues/1372)
+* Transaction confirmation; see [proposal from Adrian Hope-Bailie](https://github.com/w3c/webauthn-pay/blob/gh-pages/proposals/pr-webauthn-txconf.md)
 
 # Good Practices
 
