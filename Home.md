@@ -3,6 +3,10 @@ Per discussion in November 2019, the joint task force of the Web Authentication 
 * [[Payments use cases|use-cases]], primarily as input to the Web Authentication Working Group
 * Educational materials, primarily to help the payments industry with adoption of WebAuthn / FIDO for a variety of payments flows.
 
+# Proposals
+
+* [WebAuthN + Payment Request = Payment AuthZ](https://github.com/w3c/webauthn-pay/blob/gh-pages/proposals/pr-webauthn-txconf.md). Relates to: transaction confirmation, 3DS.
+
 # Meetings
 
 See also [meeting logistics](https://github.com/w3c/webpayments/wiki/Meetings#logistics).
