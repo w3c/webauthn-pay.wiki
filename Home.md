@@ -6,6 +6,7 @@ Per discussion in November 2019, the joint task force of the Web Authentication 
 # Proposals
 
 * [WebAuthN + Payment Request = Payment AuthZ](https://github.com/w3c/webauthn-pay/blob/gh-pages/proposals/pr-webauthn-txconf.md). Relates to: transaction confirmation, 3DS.
+* [Dirk Balfanz proposal](http://www.w3.org/2020/02/3p-creds-20200219.pdf)
 
 # Meetings
 
