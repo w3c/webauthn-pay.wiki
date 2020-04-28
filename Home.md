@@ -20,3 +20,7 @@ See also [meeting logistics](https://github.com/w3c/webpayments/wiki/Meetings#lo
 * [11 Dec 2019](https://www.w3.org/2019/12/11-webauthn-pay-minutes)
 * [27 Nov 2019](https://www.w3.org/2019/11/27-webauthn-pay-minutes)
 * [13 Nov 2019](https://www.w3.org/2019/11/13-webauthn-pay-minutes)
+
+# Mail
+
+See the [mailing list archive](https://lists.w3.org/Archives/Public/public-webauthn-pay/).
