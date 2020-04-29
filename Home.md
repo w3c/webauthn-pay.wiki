@@ -12,6 +12,7 @@ Per discussion in November 2019, the joint task force of the Web Authentication 
 
 See also [meeting logistics](https://github.com/w3c/webpayments/wiki/Meetings#logistics).
 
+* [29 Apr 2020](https://www.w3.org/2020/04/29-webauthn-pay-minutes)
 * [15 Apr 2020](https://www.w3.org/2020/04/15-webauthn-pay-minutes)
 * [18 Mar 2020](https://lists.w3.org/Archives/Public/public-webauthn-pay/2020Mar/0005.html)
 * [4 Mar 2020](https://www.w3.org/2020/03/04-webauthn-pay-minutes)
