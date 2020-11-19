@@ -90,7 +90,7 @@ In each flow below:
 In these flows, the amount of information may vary in part based on the trust relationship between the merchant and the issuing bank. For example:
 
 * **Minimal sharing**: merchant only shares a "success signal" with issuer.
-* **Moderate sharing**: merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. 
+* **Moderate sharing**: merchant shares a subset of FIDO credentials with issuer for risk assessment or partial revalidation. See the FIDO paper [Technical Note: FIDO Authentication and EMV 3-D Secure – Using FIDO for Payment Authentication](https://fidoalliance.org/technical-note-fido-authentication-and-emv-3-d-secure-using-fido-for-payment-authentication/)
 * **Maximal sharing**: merchant shares authentication assertion data with issuer for full validation. See also [WebAuthn issue 1372](https://github.com/w3c/webauthn/issues/1372)
 
 # Discussion
